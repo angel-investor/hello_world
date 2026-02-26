@@ -1,0 +1,24 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "ollama",
+    "ANTHROPIC_BASE_URL": "http://localhost:11434",
+    "API_TIMEOUT_MS": "3000000",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(dir app)",
+      "Bash(dir app/src)",
+      "Bash(dir app/src/main)",
+      "Bash(gradle test)",
+      "Bash(D:projectAndroidStudioProjectshello_worldgradlew.bat assembleDebug)",
+      "Bash(cmd /c \"D:\\\\project\\\\AndroidStudioProjects\\\\hello_world\\\\gradlew.bat assembleDebug\")"
+    ]
+  },
+  "model": "gpt-oss:20b",
+  "enabledPlugins": {
+    "pyright-lsp@claude-plugins-official": false,
+    "claude-mem@thedotmack": false,
+    "superpowers@superpowers-marketplace": false
+  }
+}
